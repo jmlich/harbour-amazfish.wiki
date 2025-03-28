@@ -18,7 +18,7 @@
 | [[Mi Band 3]]        | ?       | ?            | ?     | ?        | ?      | ?                    | ?              | ?             | ?                  | ?              | ?                        | ?              | ?            | ?         | ?           |
 | [[Mi Smart Band 4]]  | ?       | ?            | ?     | ?        | ?      | ?                    | ?              | ?             | ?                  | ?              | ?                        | ?              | ?            | ?         | ?           |
 
-## Feature Matrix Legend
+## Key
 
 - **Y** – Yes, fully implemented  
 - **P** – Partially implemented  
