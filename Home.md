@@ -1,5 +1,5 @@
 
-| Device               | Pairing | Notifications | Calls | Settings | Alarms | Sync steps/Heartrate | Sync Activities | Calendar sync | Watchface download | Firmware upload | Navigation notifications | Battery status | Music control | Sync time | Sync weather |
+| Device               | Pairing | Notifications | Calls | Settings | Alarms | Sync steps/Heartrate | Sync Activities | Calendar | Watchface download | Firmware upload | Navigation | Battery status | Music control | Sync time | Weather |
 |----------------------|---------|--------------|-------|----------|--------|----------------------|----------------|---------------|--------------------|----------------|------------------------|----------------|--------------|-----------|-------------|
 | [[Amazfit Bip Lite]]  | ?       | ?            | ?     | ?        | ?      | ?                    | ?              | ?             | ?                  | ?              | ?                        | ?              | ?            | ?         | ?           |
 | [[Amazfit Bip S]]     | ?       | ?            | ?     | ?        | ?      | ?                    | ?              | ?             | ?                  | ?              | ?                        | ?              | ?            | ?         | ?           |
