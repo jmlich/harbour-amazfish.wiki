@@ -17,3 +17,11 @@
 | [[MI Band 2]]        | ?       | ?            | ?     | ?        | ?      | ?                    | ?              | ?             | ?                  | ?              | ?                        | ?              | ?            | ?         | ?           |
 | [[Mi Band 3]]        | ?       | ?            | ?     | ?        | ?      | ?                    | ?              | ?             | ?                  | ?              | ?                        | ?              | ?            | ?         | ?           |
 | [[Mi Smart Band 4]]  | ?       | ?            | ?     | ?        | ?      | ?                    | ?              | ?             | ?                  | ?              | ?                        | ?              | ?            | ?         | ?           |
+
+## Feature Matrix Legend
+
+- **Y** – Yes, fully implemented  
+- **P** – Partially implemented  
+- **N** – Not working yet  
+- **?** – Unknown  
+- **N/A** – Not applicable (device does not have the feature)  
